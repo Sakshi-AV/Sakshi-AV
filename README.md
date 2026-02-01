@@ -5,4 +5,4 @@ I am a CSE student passionate about creating beautiful, responsive, and intellig
 🤝Looking forward to collaborate on innovative projects, internships🚀
 
 ### Languages and Tools:
-<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,javascript,mysql,git,github,vscode" height="30"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,javascript,mysql,git,github,vscode" height="30"/>
